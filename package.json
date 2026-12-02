@@ -55,7 +55,7 @@
     "test:technical-browser:ci": "npm run test:env -- --ci-fonts playwright test --config playwright.technical.config.ts"
   },
   "dependencies": {
-    "@better-auth/oauth-provider": "^1.7.28",
+    "@better-auth/oauth-provider": "^1.7.29",
     "@hono/node-server": "^2.1.11",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@openai/agents": "0.22.0",
